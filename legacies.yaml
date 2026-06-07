@@ -1,0 +1,8 @@
+# mandatory string
+id: legacies
+# mandary string
+source: /data2/source_data/legacies
+# optional list of strings. Can be absent.
+dependencies:
+  - classic
+  - delve
